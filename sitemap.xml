@@ -1,18 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Home Page -->
   <url>
     <loc>https://nabgoa.org/</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-08-22</lastmod>
     <priority>1.0</priority>
   </url>
+
+  <!-- About Us Page -->
   <url>
     <loc>https://nabgoa.org/aboutus.html</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-08-22</lastmod>
     <priority>0.8</priority>
   </url>
+
+  <!-- POSH Policy Page -->
   <url>
     <loc>https://nabgoa.org/POSH.html</loc>
-    <lastmod>2026-08-21</lastmod>
-    <priority>0.5</priority>
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Gallery Page -->
+  <url>
+    <loc>https://nabgoa.org/gallery.html</loc>
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Blog / News Page -->
+  <url>
+    <loc>https://nabgoa.org/blog.html</loc>
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contribute / Donate Page -->
+  <url>
+    <loc>https://nabgoa.org/contribute.html</loc>
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contact Us Page -->
+  <url>
+    <loc>https://nabgoa.org/contactus.html</loc>
+    <lastmod>2026-08-22</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
